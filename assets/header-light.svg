@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Neelabho Chakraborty. I build AI tools that run on your own machine. I fix bugs in open-source ML libraries. Open to remote AI/ML roles.">
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}#t0{opacity:0;animation:f0 12s ease-in-out infinite}@keyframes f0{0.0%{opacity:0}4.0%,29.3%{opacity:1}33.3%,100%{opacity:0}}#t1{opacity:0;animation:f1 12s ease-in-out infinite}@keyframes f1{33.3%{opacity:0}37.3%,62.7%{opacity:1}66.7%,100%{opacity:0}}#t2{opacity:0;animation:f2 12s ease-in-out infinite}@keyframes f2{66.7%{opacity:0}70.7%,96.0%{opacity:1}100.0%,100%{opacity:0}}</style>
+<text x="0" y="78" font-size="20" font-weight="600" fill="#0066cc">AI/ML Engineer</text>
+<text x="-4" y="160" font-size="76" font-weight="700" letter-spacing="-2" fill="#1d1d1f">Neelabho Chakraborty</text>
+<text id="t0" x="0" y="214" font-size="30" font-weight="400" fill="#6e6e73">I build AI tools that run on your own machine.</text><text id="t1" x="0" y="214" font-size="30" font-weight="400" fill="#6e6e73">I fix bugs in open-source ML libraries.</text><text id="t2" x="0" y="214" font-size="30" font-weight="400" fill="#6e6e73">Open to remote AI/ML roles.</text>
+<rect x="0" y="299" width="1200" height="1" fill="#d2d2d7"/>
+</svg>

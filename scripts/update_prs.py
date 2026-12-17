@@ -1,13 +1,18 @@
-"""Rewrite the open-source table in README.md from live pull request states.
+"""Rebuild the open-source card and table from live pull request states.
 
-Merged PRs are listed (newest first) as merged, open PRs as in review (in prs.json order), and PRs closed
-without merging are left out, so the table never overstates anything.
+Merged PRs are listed as merged (newest first), open PRs as in review (in
+prs.json order), and PRs closed without merging are left out, so nothing on
+the profile overstates the record.
 """
 import json
 import os
 import re
 import urllib.request
+from datetime import datetime
 from pathlib import Path
+from xml.sax.saxutils import escape
+
+from theme import FONT, write
 
 ROOT = Path(__file__).resolve().parent.parent
 START, END = "<!-- prs:start -->", "<!-- prs:end -->"
@@ -26,75 +31,67 @@ def fetch(ref: str) -> dict:
         pr = json.load(resp)
     return {
         "repo": repo,
-        "number": int(number),
         "title": pr["title"].replace("|", "\\|").replace("[", "\\[").replace("]", "\\]"),
         "url": pr["html_url"],
         "merged_at": pr.get("merged_at"),
-        "state": pr["state"],
-        "created_at": pr["created_at"],
+        "open": pr["state"] == "open" and not pr.get("merged_at"),
     }
 
 
-def row(pr: dict, status: str) -> str:
-    return f"| [{pr['repo']}](https://github.com/{pr['repo']}) | [{pr['title']}]({pr['url']}) | {status} |"
-
-
-def render(prs: list[dict]) -> str:
+def split(prs: list[dict]) -> tuple[list[dict], list[dict]]:
     merged = sorted((p for p in prs if p["merged_at"]), key=lambda p: p["merged_at"], reverse=True)
-    open_ = [p for p in prs if p["state"] == "open" and not p["merged_at"]]  # keep prs.json order
-    lines = ["| Project | Pull request | Status |", "|---|---|---|"]
-    lines += [row(p, f"✅ Merged {p['merged_at'][:7]}") for p in merged]
-    lines += [row(p, "🕓 Open, in review") for p in open_]
-    return "\n".join(lines)
+    return merged, [p for p in prs if p["open"]]
 
 
-def card(prs: list[dict]) -> str:
-    """An SVG summary card: counts plus one chip per project, merged ones filled."""
-    bg, ink, soft, amber, ok = "#070605", "#ece6da", "#9a9388", "#e8a33d", "#9fbf7a"
-    mono = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-    sans = "'Segoe UI', -apple-system, Helvetica, Arial, sans-serif"
-    merged = [p for p in prs if p["merged_at"]]
-    open_ = [p for p in prs if p["state"] == "open" and not p["merged_at"]]
-    projects: dict[str, str] = {}
+def table(prs: list[dict]) -> str:
+    merged, open_ = split(prs)
+    rows = ["| Project | Pull request | Status |", "|---|---|---|"]
+    for p in merged:
+        when = datetime.fromisoformat(p["merged_at"].replace("Z", "+00:00")).strftime("%b %Y")
+        rows.append(f"| [{p['repo']}](https://github.com/{p['repo']}) | [{p['title']}]({p['url']}) | Merged {when} |")
+    for p in open_:
+        rows.append(f"| [{p['repo']}](https://github.com/{p['repo']}) | [{p['title']}]({p['url']}) | In review |")
+    return "\n".join(rows)
+
+
+def card(prs: list[dict]):
+    merged, open_ = split(prs)
+    projects: dict[str, bool] = {}
     for p in merged + open_:
-        projects.setdefault(p["repo"].split("/")[1], "merged" if p["merged_at"] else "open")
-    w, h = 1200, 210
-    stats = [(len(merged), "merged", ok), (len(open_), "in review", amber), (len(projects), "projects", ink)]
-    out = []
-    for i, (n, label, color) in enumerate(stats):
-        x = 60 + i * 190
-        out.append(f'<text x="{x}" y="104" font-family="{sans}" font-size="64" font-weight="800" fill="{color}" class="n" style="animation-delay:{i * .2}s">{n}</text>'
-                   f'<text x="{x + 2}" y="136" font-family="{mono}" font-size="15" fill="{soft}">{label}</text>')
-    x, y = 640, 58
-    for name, status in projects.items():
-        tw = len(name) * 8.4 + 34
-        if x + tw > w - 40:
-            x, y = 640, y + 40
-        color = ok if status == "merged" else amber
-        fill = f'fill="{color}" fill-opacity=".14"' if status == "merged" else 'fill="none"'
-        out.append(f'<rect x="{x}" y="{y}" width="{tw:.0f}" height="28" rx="14" {fill} stroke="{color}" stroke-opacity=".6"/>'
-                   f'<circle cx="{x + 15}" cy="{y + 14}" r="4" fill="{color}"/>'
-                   f'<text x="{x + 25}" y="{y + 19}" font-family="{mono}" font-size="13" fill="{ink}">{name}</text>')
-        x += tw + 10
-    out.append(f'<text x="60" y="178" font-family="{mono}" font-size="13" fill="{soft}">'
-               f'<tspan fill="{ok}">●</tspan> merged   <tspan fill="{amber}">●</tspan> open · updated daily from GitHub</text>')
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-            f'aria-label="{len(merged)} merged and {len(open_)} open pull requests across {len(projects)} projects">'
-            '<style>.n{animation:up .9s ease-out both}@keyframes up{from{opacity:0;transform:translateY(14px)}}</style>'
-            f'<rect width="{w}" height="{h}" rx="22" fill="{bg}"/>'
-            f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="22" fill="none" stroke="{amber}" stroke-opacity=".18"/>'
-            + "".join(out) + "</svg>\n")
+        projects.setdefault(p["repo"].split("/")[1], bool(p["merged_at"]))
+
+    def render(t: dict) -> str:
+        w, h = 1200, 250
+        out = []
+        for i, (n, label) in enumerate([(len(merged), "Merged"), (len(open_), "In review"), (len(projects), "Projects")]):
+            x = 42 + i * 180
+            out.append(f'<text x="{x}" y="118" font-size="72" font-weight="700" letter-spacing="-2" fill="{t["ink"]}">{n}</text>'
+                       f'<text x="{x + 2}" y="150" font-size="17" fill="{t["soft"]}">{label}</text>')
+        x, y = 640, 62
+        for name, is_merged in projects.items():
+            tw = len(name) * 8.6 + 32
+            if x + tw > w - 42:
+                x, y = 640, y + 44
+            color = t["blue"] if is_merged else t["soft"]
+            out.append(f'<rect x="{x}" y="{y}" width="{tw:.0f}" height="32" rx="16" fill="none" stroke="{color}"/>'
+                       f'<text x="{x + tw / 2:.0f}" y="{y + 21}" text-anchor="middle" font-size="14" fill="{color}">{escape(name)}</text>')
+            x += tw + 10
+        out.append(f'<text x="44" y="{h - 40}" font-size="15" fill="{t["soft"]}">'
+                   f'<tspan fill="{t["blue"]}">Blue</tspan>: merged. Grey: in review. Updated daily from GitHub.</text>')
+        return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
+                f'aria-label="{len(merged)} merged and {len(open_)} open pull requests across {len(projects)} projects">'
+                f'<style>text{{font-family:{FONT}}}</style>'
+                f'<rect x="6" y="6" width="{w - 12}" height="{h - 12}" rx="20" fill="{t["card"]}"/>'
+                + "".join(out) + "</svg>\n")
+    return render
 
 
 def main() -> None:
-    refs = json.loads((ROOT / "prs.json").read_text())
-    prs = [fetch(r) for r in refs]
-    (ROOT / "assets").mkdir(exist_ok=True)
-    (ROOT / "assets" / "oss.svg").write_text(card(prs))
-    table = render(prs)
+    prs = [fetch(r) for r in json.loads((ROOT / "prs.json").read_text())]
+    write("oss", card(prs))
     readme = ROOT / "README.md"
     text = readme.read_text()
-    new = re.sub(f"{re.escape(START)}.*?{re.escape(END)}", f"{START}\n{table}\n{END}", text, flags=re.S)
+    new = re.sub(f"{re.escape(START)}.*?{re.escape(END)}", f"{START}\n{table(prs)}\n{END}", text, flags=re.S)
     if new != text:
         readme.write_text(new)
 
