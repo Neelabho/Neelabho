@@ -52,18 +52,18 @@ def section(title: str):
 
 def card(title: str, blurb: str, stack: str):
     def render(t: dict) -> str:
-        w, h = 600, 260
+        w, h = 600, 300
         body = "".join(
-            f'<text x="36" y="{110 + i * 26}" font-size="17" fill="{t["soft"]}">{escape(line)}</text>'
-            for i, line in enumerate(wrap(blurb, 58)[:3])
+            f'<text x="36" y="{120 + i * 30}" font-size="21" fill="{t["soft"]}">{escape(line)}</text>'
+            for i, line in enumerate(wrap(blurb, 46)[:4])
         )
         return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(title)}: {escape(blurb)}">
 <style>text{{font-family:{FONT}}}</style>
 <rect x="6" y="6" width="{w - 12}" height="{h - 12}" rx="20" fill="{t["card"]}"/>
-<text x="36" y="70" font-size="28" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{escape(title)}</text>
+<text x="36" y="70" font-size="32" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{escape(title)}</text>
 {body}
-<text x="36" y="{h - 40}" font-size="15" fill="{t["soft"]}">{escape(stack)}</text>
-<text x="{w - 36}" y="{h - 40}" text-anchor="end" font-size="16" font-weight="500" fill="{t["blue"]}">Learn more ›</text>
+<text x="36" y="{h - 38}" font-size="18" fill="{t["soft"]}">{escape(stack)}</text>
+<text x="{w - 36}" y="{h - 40}" text-anchor="end" font-size="19" font-weight="500" fill="{t["blue"]}">Learn more ›</text>
 </svg>
 """
     return render

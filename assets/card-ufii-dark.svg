@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Urban Flood Intelligence: Geospatial ML for urban waterlogging in Kolkata. 12 public datasets, spatial cross-validation ROC-AUC 0.84–0.90, SHAP explanations.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Urban Flood Intelligence: Geospatial ML for urban waterlogging in Kolkata. 12 public datasets, spatial cross-validation ROC-AUC 0.84–0.90, SHAP explanations.">
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}</style>
-<rect x="6" y="6" width="588" height="248" rx="20" fill="#161b22"/>
-<text x="36" y="70" font-size="28" font-weight="700" letter-spacing="-.5" fill="#f5f5f7">Urban Flood Intelligence</text>
-<text x="36" y="110" font-size="17" fill="#a1a1a6">Geospatial ML for urban waterlogging in Kolkata. 12 public</text><text x="36" y="136" font-size="17" fill="#a1a1a6">datasets, spatial cross-validation ROC-AUC 0.84–0.90, SHAP</text><text x="36" y="162" font-size="17" fill="#a1a1a6">explanations.</text>
-<text x="36" y="220" font-size="15" fill="#a1a1a6">Python · scikit-learn · SHAP · MapLibre</text>
-<text x="564" y="220" text-anchor="end" font-size="16" font-weight="500" fill="#2997ff">Learn more ›</text>
+<rect x="6" y="6" width="588" height="288" rx="20" fill="#161b22"/>
+<text x="36" y="70" font-size="32" font-weight="700" letter-spacing="-.5" fill="#f5f5f7">Urban Flood Intelligence</text>
+<text x="36" y="120" font-size="21" fill="#a1a1a6">Geospatial ML for urban waterlogging in</text><text x="36" y="150" font-size="21" fill="#a1a1a6">Kolkata. 12 public datasets, spatial cross-</text><text x="36" y="180" font-size="21" fill="#a1a1a6">validation ROC-AUC 0.84–0.90, SHAP</text><text x="36" y="210" font-size="21" fill="#a1a1a6">explanations.</text>
+<text x="36" y="262" font-size="18" fill="#a1a1a6">Python · scikit-learn · SHAP · MapLibre</text>
+<text x="564" y="260" text-anchor="end" font-size="19" font-weight="500" fill="#2997ff">Learn more ›</text>
 </svg>
