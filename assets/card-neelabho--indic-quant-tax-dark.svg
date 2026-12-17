@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Indic Quantization Tax: Does 4-bit quantization cost Hindi &amp; Bengali more than English? Paired evals of local LLMs with bootstrap CIs, token costs and a results site.">
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}</style>
+<rect x="6" y="6" width="588" height="288" rx="20" fill="#161b22"/>
+<text x="36" y="70" font-size="32" font-weight="700" letter-spacing="-.5" fill="#f5f5f7">Indic Quantization Tax</text>
+<text x="36" y="120" font-size="21" fill="#a1a1a6">Does 4-bit quantization cost Hindi &amp; Bengali</text><text x="36" y="150" font-size="21" fill="#a1a1a6">more than English? Paired evals of local LLMs</text><text x="36" y="180" font-size="21" fill="#a1a1a6">with bootstrap CIs, token costs and a results</text><text x="36" y="210" font-size="21" fill="#a1a1a6">site.</text>
+<text x="36" y="262" font-size="18" fill="#a1a1a6">Python</text>
+<text x="564" y="260" text-anchor="end" font-size="19" font-weight="500" fill="#2997ff">Learn more ›</text>
+</svg>

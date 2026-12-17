@@ -1,0 +1,13 @@
+{
+ "board": "..........................................",
+ "moves": [],
+ "over": null,
+ "game": 1,
+ "score": {
+  "visitors": 0,
+  "bot": 0,
+  "draws": 0
+ },
+ "players": {},
+ "seen": []
+}

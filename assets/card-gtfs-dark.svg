@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Kolkata Bus GTFS: A phone-friendly collector for Kolkata bus routes and stops, building toward an open GTFS transit dataset.">
-<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}</style>
-<rect x="6" y="6" width="588" height="288" rx="20" fill="#161b22"/>
-<text x="36" y="70" font-size="32" font-weight="700" letter-spacing="-.5" fill="#f5f5f7">Kolkata Bus GTFS</text>
-<text x="36" y="120" font-size="21" fill="#a1a1a6">A phone-friendly collector for Kolkata bus</text><text x="36" y="150" font-size="21" fill="#a1a1a6">routes and stops, building toward an open GTFS</text><text x="36" y="180" font-size="21" fill="#a1a1a6">transit dataset.</text>
-<text x="36" y="262" font-size="18" fill="#a1a1a6">HTML · JavaScript · Open data</text>
-<text x="564" y="260" text-anchor="end" font-size="19" font-weight="500" fill="#2997ff">Learn more ›</text>
-</svg>
