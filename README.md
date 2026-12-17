@@ -1,27 +1,38 @@
-### Hi, I'm Neelabho 👋
+<a href="https://neelabho.pages.dev"><img src="assets/header.svg" width="100%" alt="Neelabho Chakraborty. I build AI tools that run on your own machine."></a>
 
-I build AI tools that run on your own machine: private, fast, and checked before they're trusted. I study Data Science & AI at BITS Pilani (9.34 CGPA) and Computer Applications at Techno India University (8.35 CGPA).
+<p align="center">
+  <a href="https://neelabho.pages.dev"><img src="https://img.shields.io/badge/portfolio-neelabho.pages.dev-e8a33d?style=for-the-badge&labelColor=070605" alt="Portfolio"></a>
+  <a href="mailto:neelabhochakraborty20@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-e8a33d?style=for-the-badge&labelColor=070605&logo=gmail&logoColor=e8a33d" alt="Email"></a>
+  <img src="https://img.shields.io/badge/open_to-remote_AI%2FML_roles-9fbf7a?style=for-the-badge&labelColor=070605" alt="Open to remote AI/ML roles">
+  <img src="https://komarev.com/ghpvc/?username=Neelabho&style=for-the-badge&color=e8a33d&label=profile+views" alt="Profile views">
+</p>
 
-**Open to remote roles** in AI/ML engineering, evals and developer tools · [neelabho.pages.dev](https://neelabho.pages.dev) · neelabhochakraborty20@gmail.com
+<table><tr><td>
 
-#### What I've built
+🧠 &nbsp;I build **AI tools that run on your own machine**: private, fast, and checked before they're trusted.<br>
+🎓 &nbsp;**Data Science & AI** at BITS Pilani (9.34 CGPA) · **Computer Applications** at Techno India University (8.35 CGPA)<br>
+🔧 &nbsp;Fixing real bugs in open-source ML and developer tools: **river, SchemaStore, SHAP, JAX, mteb, supervision**<br>
+💼 &nbsp;Two paid client builds, each delivered in two weeks, including an on-prem document pipeline that recomputes invoice arithmetic so a model's wrong number never reaches the database
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Nook](https://github.com/Neelabho/nook)** | Turns the MacBook notch into a file shelf and a private local AI assistant over Ollama, with streaming, cancellation and reasoning-tag parsing. No telemetry, no dependencies. | Swift 6 · SwiftUI · Ollama |
-| **[Urban Flood Intelligence](https://github.com/Neelabho/urban-flood-intelligence)** · [live](https://neelabho.github.io/urban-flood-intelligence/) | Geospatial ML for urban waterlogging in Kolkata: 12 public datasets, spatial cross-validation (ROC-AUC 0.84–0.90), SHAP explanations, and an honest write-up of what the data cannot predict. | Python · scikit-learn · SHAP · MapLibre |
-| **[NODAL Stock Mover](https://github.com/Neelabho/nodal-stock)** · [live](https://nodal-e5m1.onrender.com) | Hackathon build for a fashion retailer: a daily, ready-to-approve list of stock moves between warehouse and stores. Every move is rule-checked by an independent validator and explained in one line. | Python |
-| **[Kolkata Bus GTFS](https://github.com/Neelabho/kolkata-bus-gtfs)** | A phone-friendly collector for recording Kolkata bus routes and stops, building toward an open GTFS dataset. | HTML · JavaScript |
+</td></tr></table>
 
-**Client work:** two paid builds, each delivered in two weeks. One is an on-premises document pipeline that recomputes invoice arithmetic, so a model's wrong number never reaches the database.
+<img src="assets/div-built.svg" width="100%" alt="What I've built">
 
-#### Open source
+<p>
+  <a href="https://github.com/Neelabho/nook"><img src="assets/card-nook.svg" width="49%" alt="Nook"></a>
+  <a href="https://github.com/Neelabho/urban-flood-intelligence"><img src="assets/card-ufii.svg" width="49%" alt="Urban Flood Intelligence"></a>
+  <a href="https://github.com/Neelabho/nodal-stock"><img src="assets/card-nodal.svg" width="49%" alt="NODAL Stock Mover"></a>
+  <a href="https://github.com/Neelabho/kolkata-bus-gtfs"><img src="assets/card-gtfs.svg" width="49%" alt="Kolkata Bus GTFS"></a>
+</p>
 
-Bug fixes and schema updates in ML and developer-tool projects. This table updates itself daily from each pull request's live status.
+<img src="assets/div-oss.svg" width="100%" alt="Open source">
+
+<img src="assets/oss.svg" width="100%" alt="Open-source pull requests, updated daily">
+
+<details>
+<summary><b>See every pull request</b> (status checked daily)</summary>
 
 <!-- prs:start -->
-**4 merged · 13 in review**
-
 | Project | Pull request | Status |
 |---|---|---|
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [fix(stylelintrc): accept secondary options of number and media rules](https://github.com/SchemaStore/schemastore/pull/6887) | ✅ Merged 2026-12 |
@@ -42,3 +53,21 @@ Bug fixes and schema updates in ML and developer-tool projects. This table updat
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [chore(pixi): update the \[tool.pixi\] schema to pixi v0.87.0](https://github.com/SchemaStore/schemastore/pull/6898) | 🕓 Open, in review |
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [chore(maturin): add pgo-dependency-group from maturin 1.16.0](https://github.com/SchemaStore/schemastore/pull/6899) | 🕓 Open, in review |
 <!-- prs:end -->
+
+</details>
+
+<img src="assets/div-stack.svg" width="100%" alt="Stack">
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,swift,ts,js,react,threejs,supabase,java,cpp,c,git,githubactions&perline=13&theme=dark" alt="Python, scikit-learn, Swift, TypeScript, JavaScript, React, Three.js, Supabase, Java, C++, C, Git, GitHub Actions">
+</p>
+<p align="center"><sub>Also: local LLMs with Ollama · RAG · MCP · structured extraction and output validation · OCR and PDF parsing · SHAP · geospatial ML</sub></p>
+
+<img src="assets/div-activity.svg" width="100%" alt="Activity">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Neelabho/Neelabho/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
+
+<p align="center"><sub>☕ Usually building after hours · <a href="https://neelabho.pages.dev">neelabho.pages.dev</a></sub></p>
