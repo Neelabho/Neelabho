@@ -17,4 +17,4 @@ I build AI tools that run on your own machine: private, fast, and checked before
 
 #### Contact
 
-neelabhochakraborty20@gmail.com
+neelabhochakraborty20@gmail.com · [neelabho.pages.dev](https://neelabho.pages.dev)
