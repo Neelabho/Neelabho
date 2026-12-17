@@ -1,7 +1,7 @@
 name: Update profile
 
 # Pull requests come from GitHub search and project cards from the pinned repos,
-# so nothing here needs editing by hand. The sorting race gets a new shuffle each day.
+# so nothing here needs editing by hand.
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -30,7 +30,7 @@ jobs:
           python scripts/build_assets.py
           python scripts/update_prs.py
           python scripts/update_pins.py
-          python scripts/sort_race.py
+          python scripts/universe.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed

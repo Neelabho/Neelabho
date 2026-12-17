@@ -53,6 +53,4 @@ I build AI tools that run on your own machine: private, fast, and checked before
 **LLMs** &nbsp; Local models with Ollama, RAG, MCP, structured extraction, output validation<br>
 **Apps** &nbsp; SwiftUI, AppKit, React, Three.js, Supabase, GitHub Actions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-race-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-race-light.svg" width="100%" alt="Sorting race."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/race-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/race-light.svg" width="100%" alt="Insertion sort, merge sort and quicksort racing on the same shuffled bars, one comparison per tick."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/universe-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/universe-light.svg" width="100%" alt="An animated universe drawn from GitHub: open-source projects I contribute to orbit as planets with my pull requests as moons, my repos form a city of files, and my commits play as a musical score."></picture>

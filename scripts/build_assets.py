@@ -1,7 +1,7 @@
 """Build the static SVGs for the profile README: header and section titles.
 
 Project cards come from pinned repos (update_pins.py), the open-source card from
-GitHub search (update_prs.py) and the sorting race from sort_race.py.
+GitHub search (update_prs.py) and the universe scene from universe.py.
 
 Flat and minimal: neutral greys, one blue accent, no gradients or shadows.
 Run: python scripts/build_assets.py
@@ -47,7 +47,7 @@ def section(title: str):
 
 def main() -> None:
     write("header", header)
-    for slug, title in [("built", "Built."), ("oss", "Open source."), ("stack", "Toolkit."), ("race", "Sorting race.")]:
+    for slug, title in [("built", "Built."), ("oss", "Open source."), ("stack", "Toolkit.")]:
         write(f"title-{slug}", section(title))
 
 
