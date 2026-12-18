@@ -38,6 +38,15 @@ I build AI tools that run on your own machine: private, fast, and checked before
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [fix(setuptools-scm): add search_parent_directories, dist_name and write_to_template](https://github.com/SchemaStore/schemastore/pull/6888) | Merged Dec 2026 |
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [fix(mypy): add report_deprecated_as_note and show_error_end](https://github.com/SchemaStore/schemastore/pull/6886) | Merged Dec 2026 |
 | [online-ml/river](https://github.com/online-ml/river) | [Fix additive seasonal initialization in Holt-Winters](https://github.com/online-ml/river/pull/2086) | Merged Nov 2026 |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [streamlit-config: add options from Streamlit 1.68](https://github.com/SchemaStore/schemastore/pull/6924) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [aider: add options from aider 0.86 to the .aider.conf.yml schema](https://github.com/SchemaStore/schemastore/pull/6923) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [cdxgen: add missing configuration options](https://github.com/SchemaStore/schemastore/pull/6922) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [vault: add 26 documented server configuration options](https://github.com/SchemaStore/schemastore/pull/6921) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [skypilot-task: add secrets, job, pool, config, volumes and api_server_access](https://github.com/SchemaStore/schemastore/pull/6920) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [github-prompt: match the keys gh-models reads](https://github.com/SchemaStore/schemastore/pull/6919) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [Add schema for the Allstar Secret Scanning policy](https://github.com/SchemaStore/schemastore/pull/6918) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [allstar: make action and optConfig optional in org-level policy configs](https://github.com/SchemaStore/schemastore/pull/6917) | In review |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [streamlit-config: accept hex colors, font sizes, radii and font names](https://github.com/SchemaStore/schemastore/pull/6916) | In review |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | [fix(ollama): make a new async client when the event loop changes](https://github.com/run-llama/llama_index/pull/24989) | In review |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [fix: keep cached HybridSearch results separate per fusion setting](https://github.com/embeddings-benchmark/mteb/pull/6352) | In review |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [Support edge_order=2 in jnp.gradient](https://github.com/jax-ml/jax/pull/43559) | In review |
