@@ -2,7 +2,7 @@
 
 [Portfolio](https://neelabho.pages.dev) &nbsp;·&nbsp; [Email](mailto:neelabhochakraborty20@gmail.com) &nbsp;·&nbsp; Open to remote AI/ML roles
 
-I build AI tools that run on your own machine: private, fast, and checked before they're trusted. I study Data Science & AI at BITS Pilani (9.34 CGPA) and Computer Applications at Techno India University (8.35 CGPA). I've shipped two paid client builds, each in two weeks, including an on-premises document pipeline that recomputes invoice arithmetic so a model's wrong number never reaches the database.
+I build AI tools that run on your own machine: private, fast, and checked before they're trusted. I study Data Science & AI at BITS Pilani and Computer Applications at Techno India University. 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-light.svg" width="100%" alt="Built."></picture>
 
