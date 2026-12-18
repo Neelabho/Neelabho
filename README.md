@@ -1,8 +1,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/header-light.svg" width="100%" alt="Neelabho Chakraborty, AI/ML engineer. I build AI tools that run on your own machine."></picture>
 
-[Portfolio](https://neelabho.pages.dev) &nbsp;·&nbsp; [Email](mailto:neelabhochakraborty20@gmail.com) &nbsp;·&nbsp; Open to remote AI/ML roles
+<p align="center">
+  <a href="https://neelabho.pages.dev">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:neelabhochakraborty20@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  Open to remote AI/ML roles
+</p>
 
-I build AI tools that run on your own machine: private, fast, and checked before they're trusted. I study Data Science & AI at BITS Pilani and Computer Applications at Techno India University. 
+<p align="center">
+  I build <strong>AI tools</strong> that run on your <strong>own machine</strong>: private, fast, and verified before they're trusted.
+  <br>
+  I study Data Science & AI at BITS Pilani and Computer Applications at Techno India University.
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-light.svg" width="100%" alt="Built."></picture>
 
