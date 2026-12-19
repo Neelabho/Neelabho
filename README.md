@@ -11,7 +11,7 @@
 <p align="center">
   I build <strong>AI tools</strong> that run on your <strong>own machine</strong>: private, fast, and verified before they're trusted.
   <br>
-  I study Data Science & AI Development at BITS Pilani and Computer Applications at Techno India University.
+  Pursuing Data Science & AI Development at BITS Pilani and Computer Applications at Techno India University.
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-dark.svg"><img src="https://raw.githubusercontent.com/Neelabho/Neelabho/main/assets/title-built-light.svg" width="100%" alt="Built."></picture>
