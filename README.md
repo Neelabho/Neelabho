@@ -57,6 +57,9 @@
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [fix(setuptools-scm): add search_parent_directories, dist_name and write_to_template](https://github.com/SchemaStore/schemastore/pull/6888) | Merged Dec 2026 |
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [fix(mypy): add report_deprecated_as_note and show_error_end](https://github.com/SchemaStore/schemastore/pull/6886) | Merged Dec 2026 |
 | [online-ml/river](https://github.com/online-ml/river) | [Fix additive seasonal initialization in Holt-Winters](https://github.com/online-ml/river/pull/2086) | Merged Nov 2026 |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | [Let conversation.search order its first turns with a reranker](https://github.com/ClickHouse/loom/pull/8939) | In review |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | [Hand off an embedding built from a long turn's start and end](https://github.com/ClickHouse/loom/pull/8938) | In review |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | [Collapse repeated turns in conversation.search](https://github.com/ClickHouse/loom/pull/8937) | In review |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | [fix(ollama): make a new async client when the event loop changes](https://github.com/run-llama/llama_index/pull/24989) | In review |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [Support edge_order=2 in jnp.gradient](https://github.com/jax-ml/jax/pull/43559) | In review |
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | [fix(ets): keep the error distribution in AutoETS forward and simulate](https://github.com/Nixtla/statsforecast/pull/1370) | In review |
